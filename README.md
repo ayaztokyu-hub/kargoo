@@ -66,6 +66,9 @@ Supported workers:
 
 ## 📷 Screenshots
 ![image alt](https://raw.githubusercontent.com/ayaztokyu-hub/kargoo/0bcdb4e5ec188113a6c4f1b03b82a3324c2efcba/Screenshot%20(16).png)
+![image alt](https://raw.githubusercontent.com/ayaztokyu-hub/kargoo/0bcdb4e5ec188113a6c4f1b03b82a3324c2efcba/Screenshot%20(11).png)
+![image alt](https://raw.githubusercontent.com/ayaztokyu-hub/kargoo/0bcdb4e5ec188113a6c4f1b03b82a3324c2efcba/Screenshot%20(14).png )
+![image alt](https://raw.githubusercontent.com/ayaztokyu-hub/kargoo/0bcdb4e5ec188113a6c4f1b03b82a3324c2efcba/Screenshot%20(14).png )
 
 
 ## 📂 Project Structure
