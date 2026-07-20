@@ -65,16 +65,8 @@ Supported workers:
 | Version Control | Git & GitHub |
 
 ## 📷 Screenshots
-Create a `screenshots/` folder and add:
-- home.png
-- workers.png
-- details.png
-- ai.png
+![image alt](https://raw.githubusercontent.com/ayaztokyu-hub/kargoo/0bcdb4e5ec188113a6c4f1b03b82a3324c2efcba/Screenshot%20(16).png)
 
-Example:
-```md
-![Home](screenshots/home.png)
-```
 
 ## 📂 Project Structure
 ```text
