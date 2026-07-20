@@ -6,159 +6,45 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?logo=tailwindcss)
 ![Google Gemini](https://img.shields.io/badge/Google-Gemini_AI-orange)
 ![Vercel](https://img.shields.io/badge/Deployment-Vercel-black?logo=vercel)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ## 📖 Project Overview
+KarGoo is an AI-powered marketplace that helps users find skilled home service workers and uses **Google Gemini 3 Flash Preview** to recommend the most suitable worker based on a user's problem.
 
-KarGoo is an AI-powered marketplace that connects customers with skilled local workers such as electricians, plumbers, carpenters, painters, cleaners, AC technicians, and appliance repair technicians.
+## 🎯 Problem
+In many Pakistani communities, finding reliable electricians, plumbers, carpenters, painters, cleaners, or AC technicians often depends on personal contacts, WhatsApp groups, or social media. This process is slow and unreliable.
 
-The platform helps users quickly find the right professional for their home maintenance problems while using Google Gemini AI to recommend the most suitable worker based on the customer's description.
-
-This project was built as an original end-to-end AI application for the **Final Project – Ship Your AI App** assignment.
-
----
-
-# 🎯 The Problem
-
-Finding trustworthy skilled workers in many communities is still difficult.
-
-People often rely on:
-
-- Asking friends or relatives
-- WhatsApp groups
-- Facebook posts
-- Word of mouth
-
-This process is slow, unreliable, and frustrating, especially during urgent situations.
-
----
-
-# 💡 The Solution
-
-KarGoo provides a simple platform where users can:
-
-- Search skilled workers
-- Browse service categories
-- View worker profiles
-- Get AI-powered recommendations for their home maintenance problems
-- Receive an estimated visit fee before contacting a worker
-
-This makes finding the right professional much faster and easier.
-
----
-
-# 🌐 Live Demo
-
-### 🚀 Live Application
-
-https://kargoo-black.vercel.app/
-
-### 💻 GitHub Repository
-
-https://github.com/ayaztokyu-hub/kargoo
-
----
-
-# ✨ Features
-
-## 🏠 Home Page
-
-- Modern responsive landing page
-- Clean user interface
-- Professional hero section
-
-## 🔍 Search Workers
-
-Users can search workers by service.
-
-## 🗂 Filter Workers
-
-Browse workers using service categories.
-
-## 👷 Worker Cards
-
-Each worker card displays:
-
-- Worker name
-- Profession
-- Rating
-- Experience
-- Location
-
-## 📄 Worker Details
-
-Detailed worker information including:
-
-- Skills
-- Experience
-- Contact details
-- Ratings
-
-## ⭐ Featured Workers
-
-Highlights experienced and highly-rated workers.
-
-## 🤖 AI Worker Recommendation
-
-Users describe their home maintenance problem.
-
-The AI recommends:
-
-- Best worker type
-- Reason for recommendation
+## 💡 Solution
+KarGoo provides a simple interface to browse workers and an AI assistant that analyzes a customer's issue and recommends:
+- Worker type
+- Reason
 - Estimated visit fee (PKR)
 
-Example:
+## 🌐 Live Demo
+- Live App: https://kargoo-black.vercel.app/
+- GitHub: https://github.com/ayaztokyu-hub/kargoo
 
-**Customer Input**
+## ✨ Features
+- Responsive homepage
+- Search workers
+- Filter by category
+- Worker cards
+- Worker detail page
+- Featured workers
+- AI-powered worker recommendation
+- Secure environment variable configuration
 
-> "My AC is leaking water."
+## 🤖 AI Feature
+The application uses **Google Gemini 3 Flash Preview**.
 
-**AI Response**
+### AI Instructions
+The AI is instructed to:
+- Read the user's home maintenance problem.
+- Recommend the most suitable worker.
+- Explain the reason.
+- Estimate a visit fee in PKR.
+- Respond in a consistent format.
 
-```
-🔧 Worker:
-AC Technician
-
-📝 Reason:
-The issue indicates a possible drainage or cooling system problem.
-
-💰 Estimated Fee:
-PKR 1,500–2,500
-```
-
----
-
-# 🧠 AI Feature
-
-KarGoo uses **Google Gemini 3 Flash** to analyze customer problems.
-
-Instead of simply searching categories, the AI understands the user's description and recommends the most appropriate worker.
-
-## AI Workflow
-
-1. User describes a home maintenance issue.
-2. The request is sent to the Gemini API.
-3. Gemini analyzes the problem.
-4. AI identifies the correct worker.
-5. AI explains the recommendation.
-6. AI estimates the expected visit fee.
-
----
-
-# 📝 AI Instructions (System Prompt)
-
-The AI assistant is instructed to:
-
-- Act as KarGoo's home service advisor.
-- Read and understand the customer's maintenance problem.
-- Recommend the most suitable worker category.
-- Explain why that worker is appropriate.
-- Estimate a reasonable visit fee in Pakistani Rupees (PKR).
-- Return responses in a consistent and easy-to-read format.
-
-Supported worker categories include:
-
+Supported workers:
 - Electrician
 - Plumber
 - Painter
@@ -167,224 +53,91 @@ Supported worker categories include:
 - AC Technician
 - Appliance Repair Technician
 
----
+## 🛠 Tech Stack
+| Category | Technology |
+|---|---|
+| Framework | Next.js 16 |
+| UI | React 19 |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| AI | Google Gemini 3 Flash Preview |
+| Deployment | Vercel |
+| Version Control | Git & GitHub |
 
-# 🛠 Tech Stack
+## 📷 Screenshots
+Create a `screenshots/` folder and add:
+- home.png
+- workers.png
+- details.png
+- ai.png
 
-## Frontend
-
-- Next.js 16
-- React 19
-- TypeScript
-
-## Styling
-
-- Tailwind CSS
-
-## Artificial Intelligence
-
-- Google Gemini 3 Flash API
-
-## Deployment
-
-- Vercel
-
-## Development Tools
-
-- Visual Studio Code
-- Git
-- GitHub
-
----
-
-# 📷 Application Screenshots
-
-> Replace these placeholders with your screenshots.
-
-## 🏠 Home Page
-
+Example:
+```md
 ![Home](screenshots/home.png)
-
----
-
-## 🔍 Search & Worker Listing
-
-![Workers](screenshots/workers.png)
-
----
-
-## 👷 Worker Details
-
-![Worker Details](screenshots/details.png)
-
----
-
-## 🤖 AI Recommendation
-
-![AI Feature](screenshots/ai.png)
-
----
-
-# 📂 Project Structure
-
-```
-kargoo/
-│
-├── app/
-│   ├── api/
-│   ├── worker/
-│   └── page.tsx
-│
-├── components/
-│
-├── public/
-│
-├── styles/
-│
-├── lib/
-│
-├── package.json
-│
-└── README.md
 ```
 
----
+## 📂 Project Structure
+```text
+app/
+components/
+public/
+README.md
+package.json
+```
 
-# ⚙️ Installation
-
-Clone the repository.
-
+## ⚙️ Installation
 ```bash
 git clone https://github.com/ayaztokyu-hub/kargoo.git
-```
-
-Move into the project folder.
-
-```bash
 cd kargoo
-```
-
-Install dependencies.
-
-```bash
 npm install
 ```
 
----
-
-# 🔐 Environment Variables
-
-Create a `.env.local` file.
-
+## 🔐 Environment Variables
+Create `.env.local`
 ```env
 GEMINI_API_KEY=YOUR_API_KEY
 ```
 
-> **Important:** Never commit API keys or secrets to GitHub.
-
----
-
-# ▶️ Run the Project
-
-Start the development server.
-
+## ▶️ Run
 ```bash
 npm run dev
 ```
 
-Open:
+## 🚀 Deployment
+Deployed on Vercel with environment variables configured securely.
 
-```
-http://localhost:3000
-```
+## 🎓 What I Learned
+- Next.js development
+- React components
+- Tailwind CSS
+- Google Gemini API integration
+- API routes
+- Environment variables
+- Git & GitHub
+- Vercel deployment
 
----
-
-# 🚀 Deployment
-
-The application is deployed using **Vercel**.
-
-Environment variables are securely configured within the Vercel dashboard.
-
----
-
-# 🎓 What I Learned
-
-During this project I learned:
-
-- Building a complete Next.js application
-- Creating reusable React components
-- Using Tailwind CSS for responsive UI
-- Integrating Google Gemini AI APIs
-- Working with server-side API routes
-- Managing environment variables securely
-- Deploying production applications using Vercel
-- Organizing a real-world project using Git and GitHub
-
----
-
-# 🔮 Future Improvements
-
-Possible future enhancements include:
-
-- User authentication
-- Worker registration portal
-- Customer booking system
-- Real-time chat
-- Online payments
-- Location-based worker search
-- Reviews and feedback
+## 🔮 Future Improvements
+- Authentication
+- Booking system
+- Chat
+- Reviews
+- Maps
+- Payments
 - Admin dashboard
-- AI multilingual support
 
----
+## ✅ Assignment Checklist
+- ✅ Original idea
+- ✅ Solves a real problem
+- ✅ Complete working app
+- ✅ AI feature
+- ✅ Public GitHub repository
+- ✅ Live deployment
+- ✅ Professional README
 
-# ✅ Assignment Requirements Checklist
-
-| Requirement | Status |
-|------------|--------|
-| Original Idea | ✅ |
-| Solves a Real Problem | ✅ |
-| Complete Working Application | ✅ |
-| AI-Powered Feature | ✅ |
-| Public GitHub Repository | ✅ |
-| Live Deployment | ✅ |
-| Responsive Design | ✅ |
-| Environment Variables Used | ✅ |
-| Professional README | ✅ |
-
----
-
-# 👨‍💻 Author
-
+## 👨‍💻 Author
 **Ayaz Ahmed**
 
-BS Commerce Student
+GitHub: https://github.com/ayaztokyu-hub
 
-GitHub:
-https://github.com/ayaztokyu-hub
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-## 🙏 Acknowledgements
-
-This project was developed as part of the **Final Project – Ship Your AI App** assignment.
-
-Special thanks to:
-
-- Next.js
-- React
-- Tailwind CSS
-- Google Gemini AI
-- Vercel
-- GitHub
-
----
-
-⭐ If you found this project interesting, consider giving it a star on GitHub.
+## 📄 License
+MIT License
