@@ -64,6 +64,17 @@ Supported workers:
 | Deployment | Vercel |
 | Version Control | Git & GitHub |
 
+## 📷 Screenshots
+Create a `screenshots/` folder and add:
+- home.png
+- workers.png
+- details.png
+- ai.png
+
+Example:
+```md
+![Home](screenshots/home.png)
+```
 
 ## 📂 Project Structure
 ```text
